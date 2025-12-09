@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { background: transparent; color: white; font-family: Arial; }
+    .bar-container {
+      width: 400px;
+      height: 25px;
+      background: #333;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    .bar {
+      height: 100%;
+      width: 0%;
+      background: #00aaff;
+      transition: width 0.5s;
+    }
+  </style>
+</head>
+<body>
+  <div class="bar-container">
+    <div id="bar" class="bar"></div>
+  </div>
+
+<script>
+let likes = 0;
+setInterval(() => {
+  likes += 10;
+  document.getElementById("bar").style.width = (likes % 100) + "%";
+}, 1000);
+</script>
+
+</body>
+</html>
